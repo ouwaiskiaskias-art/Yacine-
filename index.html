@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ياسين للاستيراد | Yacine Import</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Cairo', 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    html[dir="ltr"] body {
+      font-family: 'Inter', 'Cairo', system-ui, -apple-system, sans-serif;
+    }
+    .lang-btn.is-active {
+      background-color: #d97706;
+      color: #0f172a;
+      border-color: #fde68a;
+      box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.35), 0 0 14px rgba(245, 158, 11, 0.55);
+    }
+    .country-card.is-selected {
+      background-color: #b45309;
+      color: #ffffff;
+      border-color: #fde68a;
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.35), 0 8px 22px -6px rgba(180, 83, 9, 0.65);
+    }
+    .btn-glow {
+      transition: transform 150ms ease, box-shadow 180ms ease, background-color 150ms ease, border-color 150ms ease;
+    }
+    .btn-glow:hover,
+    .btn-glow:focus-visible {
+      box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.25), 0 0 16px rgba(245, 158, 11, 0.35);
+    }
+    .btn-glow-amber {
+      box-shadow: 0 0 12px rgba(217, 119, 6, 0.28);
+    }
+    .btn-glow-amber:hover,
+    .btn-glow-amber:focus-visible {
+      box-shadow: 0 0 0 2px rgba(253, 230, 138, 0.65), 0 0 20px rgba(245, 158, 11, 0.6);
+    }
+    .btn-glow-emerald {
+      box-shadow: 0 0 12px rgba(5, 150, 105, 0.32);
+    }
+    .btn-glow-emerald:hover,
+    .btn-glow-emerald:focus-visible {
+      box-shadow: 0 0 0 2px rgba(167, 243, 208, 0.65), 0 0 22px rgba(16, 185, 129, 0.62);
+    }
+    .btn-glow-light:hover,
+    .btn-glow-light:focus-visible {
+      box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.55), 0 0 18px rgba(251, 191, 36, 0.35);
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-900 antialiased selection:bg-amber-200 selection:text-slate-950">
+  <!-- Top Utility Bar with Language Switcher -->
+  <div class="bg-slate-950 text-white border-b border-slate-800">
+    <div class="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs">
+      <div class="flex items-center gap-1.5 font-bold">
+        <span class="inline-block h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.9)]"></span>
+        <span id="top-bar-brand">ياسين للاستيراد (Yacine Import) — واتساب: 0552462420</span>
+      </div>
+
+      <!-- Language Switcher Buttons -->
+      <div class="inline-flex items-center gap-1" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="ar" class="lang-btn btn-glow is-active rounded-lg border border-slate-700 bg-slate-800 px-2.5 py-1 text-[11px] font-extrabold text-white hover:bg-slate-700 cursor-pointer">
+          العربية
+        </button>
+        <button type="button" data-lang="fr" class="lang-btn btn-glow rounded-lg border border-slate-700 bg-slate-800 px-2.5 py-1 text-[11px] font-extrabold text-slate-200 hover:bg-slate-700 cursor-pointer">
+          Français
+        </button>
+        <button type="button" data-lang="en" class="lang-btn btn-glow rounded-lg border border-slate-700 bg-slate-800 px-2.5 py-1 text-[11px] font-extrabold text-slate-200 hover:bg-slate-700 cursor-pointer">
+          English
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-300 shadow-sm">
+    <div class="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2.5">
+      <a href="#top" class="flex items-center gap-2.5 text-start group rounded-xl p-0.5">
+        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-amber-700 text-white shadow-[0_0_12px_rgba(180,83,9,0.35)] group-hover:shadow-[0_0_16px_rgba(217,119,6,0.6)] transition" aria-hidden="true">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="12" r="7.5" />
+            <ellipse cx="11" cy="12" rx="3.4" ry="7.5" />
+            <path d="M3.8 12h14.4" />
+            <path d="M16.5 6.5h4.5m-2.2-2.2 2.2 2.2-2.2 2.2" />
+          </svg>
+        </span>
+        <span>
+          <span id="header-title" class="block text-base sm:text-lg font-extrabold leading-tight text-slate-900">ياسين للاستيراد</span>
+          <span id="header-sub" class="block text-[11px] font-semibold leading-tight text-slate-600">Yacine Import • استيراد مصغر</span>
+        </span>
+      </a>
+
+      <nav class="flex flex-wrap items-center gap-1.5 text-xs font-bold">
+        <a id="nav-how" href="#how-it-works" class="btn-glow btn-glow-light rounded-lg bg-slate-100 hover:bg-amber-50 hover:border-amber-500 text-slate-900 px-2.5 py-1.5 border border-slate-300">
+          آلية العمل
+        </a>
+        <a id="nav-countries" href="#countries-section" class="btn-glow btn-glow-light rounded-lg bg-slate-100 hover:bg-amber-50 hover:border-amber-500 text-slate-900 px-2.5 py-1.5 border border-slate-300">
+          الدول
+        </a>
+        <a id="nav-policies" href="#policies-section" class="btn-glow btn-glow-light rounded-lg bg-slate-100 hover:bg-amber-50 hover:border-amber-500 text-slate-900 px-2.5 py-1.5 border border-slate-300">
+          الشرط والسياسات
+        </a>
+        <a id="nav-quote" href="#quote-section" class="btn-glow btn-glow-amber rounded-lg bg-amber-700 hover:bg-amber-600 border border-amber-500 text-white px-3 py-1.5">
+          طلب تسعير
+        </a>
+        <a id="nav-faq" href="#faq-section" class="btn-glow btn-glow-light rounded-lg bg-slate-100 hover:bg-amber-50 hover:border-amber-500 text-slate-900 px-2.5 py-1.5 border border-slate-300">
+          الأسئلة الشائعة
+        </a>
+        <a id="header-wa-link" href="https://wa.me/213552462420?text=" target="_blank" rel="noopener noreferrer"
+           class="btn-glow btn-glow-emerald rounded-lg bg-emerald-700 hover:bg-emerald-600 border border-emerald-400 text-white px-3 py-1.5">
+          واتساب 0552462420
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+    <!-- Confirmation Status Bar -->
+    <div id="status-bar" role="status" aria-live="polite"
+         class="rounded-2xl border-2 border-amber-700 bg-amber-50 px-4 py-3 text-xs sm:text-sm font-extrabold text-slate-950 flex flex-wrap items-center justify-between gap-3">
+      <span id="status-message">اللغة: العربية (RTL) • الدولة: غير محددة بعد • التفاوض على السعر عبر واتساب: 0552462420</span>
+      <a id="status-wa-link" href="https://wa.me/213552462420?text=" target="_blank" rel="noopener noreferrer"
+         class="btn-glow btn-glow-emerald rounded-xl bg-emerald-700 hover:bg-emerald-600 border border-emerald-400 text-white px-3.5 py-1.5 text-xs font-extrabold">
+        واتساب مباشر
+      </a>
+    </div>
+
+    <!-- Hero Section with Prominent Opening Motto Right at the Top -->
+    <section class="rounded-3xl bg-slate-900 text-white p-6 sm:p-10 shadow-md border border-slate-800 space-y-6">
+      <!-- Prominent Opening Motto / Slogan at the Very Top of Hero -->
+      <div id="hero-motto-banner"
+           class="rounded-2xl bg-amber-500 text-slate-950 border-2 border-amber-300 px-4 sm:px-6 py-3.5 shadow-sm flex items-center justify-between gap-3">
+        <p id="hero-motto-text" class="text-sm sm:text-lg font-extrabold leading-snug">
+          نستورد السلع القانونية والمسموح استيرادها
+        </p>
+        <span id="hero-motto-badge" class="shrink-0 rounded-xl bg-slate-950 text-amber-300 px-3 py-1 text-xs font-extrabold">
+          ✓ قانوني ومسموح
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-8 space-y-4">
+          <h1 id="hero-title" class="text-2xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+            ياسين للاستيراد — استيراد مصغر من 6 دول بتفاوض مباشر عبر واتساب
+          </h1>
+          <p id="hero-subtitle" class="text-sm sm:text-base text-slate-200 leading-relaxed max-w-3xl">
+            ننسّق طلبات الاستيراد المصغر من إندونيسيا، الصين، دبي / الإمارات، السعودية، مصر، وتركيا. لا نعرض أسعاراً ثابتة أو حاسبات سعرية على الموقع؛ لأن السعر يتم التفاوض فيه مباشرة عبر واتساب (0552462420)، ويُحدَّد سعر الكيلوغرام الواحد (1 كغ) حسب نوعية السلعة والبلد المستورد منه.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a id="hero-wa-link" href="https://wa.me/213552462420?text=" target="_blank" rel="noopener noreferrer"
+               class="btn-glow btn-glow-emerald rounded-2xl bg-emerald-600 hover:bg-emerald-500 border border-emerald-300 text-white px-5 py-3 text-sm font-extrabold">
+              تفاوض عبر واتساب (0552462420)
+            </a>
+            <a id="hero-quote-link" href="#quote-section"
+               class="btn-glow btn-glow-light rounded-2xl bg-white hover:bg-amber-50 border border-amber-200 text-slate-950 px-5 py-3 text-sm font-extrabold">
+              تعبئة نموذج الطلب
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 rounded-2xl bg-slate-800 border border-slate-700 p-5 space-y-3">
+          <div id="hero-card-title" class="text-sm font-extrabold text-amber-300">ضوابط التعامل والتسعير</div>
+          <p id="hero-card-item1" class="text-xs sm:text-sm text-slate-100 leading-relaxed">
+            • نقتصر على السلع القانونية والمسموح استيرادها فقط.
+          </p>
+          <p id="hero-card-item2" class="text-xs sm:text-sm text-slate-100 leading-relaxed">
+            • سعر الكيلوغرام الواحد (1 كغ) يعتمد على نوعية السلعة والبلد المستورد منه.
+          </p>
+          <p id="hero-card-item3" class="text-xs sm:text-sm text-slate-100 leading-relaxed">
+            • يتم التفاوض على السعر مباشرة عبر واتساب على الرقم 0552462420.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="rounded-3xl bg-white border border-slate-300 p-6 sm:p-8 shadow-sm space-y-6">
+      <div class="space-y-1.5 border-b border-slate-200 pb-4">
+        <h2 id="how-heading" class="text-xl sm:text-2xl font-extrabold text-slate-900">آلية العمل</h2>
+        <p id="how-desc" class="text-xs sm:text-sm text-slate-700">خطوات واضحة ومباشرة من اختيار الدولة والسلعة القانونية حتى التسليم.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="rounded-2xl bg-slate-50 border border-slate-300 p-4 space-y-2">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-amber-700 text-white text-sm font-extrabold">1</span>
+          <h3 id="step1-title" class="text-sm sm:text-base font-extrabold text-slate-900">تحديد الدولة والسلعة القانونية</h3>
+          <p id="step1-body" class="text-xs sm:text-sm text-slate-700 leading-relaxed">اختر بلد المنشأ من الأبعد إلى الأقرب وحدّد نوعية السلعة القانونية والوزن أو الكمية.</p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-300 p-4 space-y-2">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-amber-700 text-white text-sm font-extrabold">2</span>
+          <h3 id="step2-title" class="text-sm sm:text-base font-extrabold text-slate-900">التحقق من السماح القانوني</h3>
+          <p id="step2-body" class="text-xs sm:text-sm text-slate-700 leading-relaxed">نراجع مطابقة السلعة لقواعد الاستيراد المسموح بها قبل اعتماد الطلب.</p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-300 p-4 space-y-2">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-amber-700 text-white text-sm font-extrabold">3</span>
+          <h3 id="step3-title" class="text-sm sm:text-base font-extrabold text-slate-900">التفاوض عبر واتساب (0552462420)</h3>
+          <p id="step3-body" class="text-xs sm:text-sm text-slate-700 leading-relaxed">نتفاوض مباشرة على السعر وفق نوعية السلعة والبلد المستورد منه (1 كغ) وشروط الدفع.</p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-300 p-4 space-y-2">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-amber-700 text-white text-sm font-extrabold">4</span>
+          <h3 id="step4-title" class="text-sm sm:text-base font-extrabold text-slate-900">الشحن والتسليم</h3>
+          <p id="step4-body" class="text-xs sm:text-sm text-slate-700 leading-relaxed">نوافيك بمراحل الشحن وصولاً إلى مدينة التسليم المتفق عليها.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Origin Countries Section (Ordered Farthest to Nearest Relative to Algeria) -->
+    <section id="countries-section" class="rounded-3xl bg-white border border-slate-300 p-6 sm:p-8 shadow-sm space-y-6">
+      <div class="space-y-2 border-b border-slate-200 pb-4">
+        <span id="countries-badge" class="inline-block rounded-full bg-amber-100 border border-amber-300 px-3 py-1 text-xs font-extrabold text-amber-950">
+          من الأبعد إلى الأقرب بالنسبة للجزائر
+        </span>
+        <h2 id="countries-heading" class="text-xl sm:text-3xl font-extrabold text-slate-900">
+          دول الاستيراد (من الأبعد إلى الأقرب)
+        </h2>
+        <p id="countries-desc" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+          الدول مرتبة من الأبعد إلى الأقرب: 1. إندونيسيا، 2. الصين، 3. دبي / الإمارات، 4. السعودية، 5. مصر، 6. تركيا. اختر الدولة بالضغط على البطاقة أو من القائمة المنسدلة.
+        </p>
+      </div>
+
+      <!-- Clickable <button type="button"> Country Pills/Cards -->
+      <div id="country-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+
+      <!-- Real <select> Dropdown + Active Selection Box -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center rounded-2xl bg-slate-50 border border-slate-300 p-4">
+        <div class="md:col-span-6 space-y-1.5">
+          <label for="origin-country-select" id="country-select-label" class="block text-xs sm:text-sm font-extrabold text-slate-900">
+            اختر بلد المنشأ من القائمة المنسدلة:
+          </label>
+          <select id="origin-country-select" class="w-full rounded-xl border-2 border-slate-300 bg-white px-3.5 py-2.5 text-sm font-extrabold text-slate-950 focus:border-amber-700 focus:outline-none cursor-pointer"></select>
+        </div>
+
+        <div class="md:col-span-6 rounded-xl bg-white border border-slate-300 p-3.5 space-y-1">
+          <div id="selected-country-caption" class="text-xs font-bold text-slate-600">البلد المختار حالياً:</div>
+          <div id="selected-country-name" class="text-sm sm:text-base font-extrabold text-amber-800">لم يتم اختيار دولة بعد</div>
+          <div id="selected-country-note" class="text-xs font-semibold text-slate-700">
+            سعر 1 كغ يعتمد على نوعية السلعة والبلد • التفاوض عبر واتساب (0552462420)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Per-1kg Condition & Policies Section (No Numeric Prices / No Calculators) -->
+    <section id="policies-section" class="rounded-3xl bg-white border border-slate-300 p-6 sm:p-8 shadow-sm space-y-6">
+      <div class="space-y-1.5 border-b border-slate-200 pb-4">
+        <h2 id="policies-heading" class="text-xl sm:text-2xl font-extrabold text-slate-900">
+          شرط الكيلوغرام الواحد (1 كغ) والسياسات
+        </h2>
+        <p id="policies-desc" class="text-xs sm:text-sm text-slate-700">
+          نعتمد وضوح الشروط منذ البداية دون عرض أي أسعار ثابتة أو حاسبات سعرية على الموقع.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="rounded-2xl bg-amber-50 border-2 border-amber-300 p-5 space-y-2">
+          <h3 id="policy1-title" class="text-base font-extrabold text-amber-950">شرط تحديد سعر الكيلوغرام الواحد (1 كغ)</h3>
+          <p id="policy1-body" class="text-xs sm:text-sm text-slate-800 leading-relaxed">
+            يُحدَّد سعر الكيلوغرام الواحد (1 كغ) حسب نوعية السلعة والبلد المستورد منه (من إندونيسيا الأبعد إلى تركيا الأقرب)، ويتم التفاوض على السعر النهائي مباشرة عبر واتساب على الرقم 0552462420.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-300 p-5 space-y-2">
+          <h3 id="policy2-title" class="text-base font-extrabold text-slate-900">السلع القانونية والمسموح استيرادها</h3>
+          <p id="policy2-body" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            نستورد السلع القانونية والمسموح استيرادها فقط. لا نقبل أي مواد محظورة أو مقيدة أو مخالفة للقوانين التنظيمية المعمول بها.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-300 p-5 space-y-2">
+          <h3 id="policy3-title" class="text-base font-extrabold text-slate-900">التفاوض والاتفاق على الشروط</h3>
+          <p id="policy3-body" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            يتم الاتفاق عبر واتساب على تفاصيل المنتج، الوزن أو الكمية، آلية الدفع أو العربون، والمدة التقديرية للوصول قبل بدء التنفيذ.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 border border-slate-300 p-5 space-y-2">
+          <h3 id="policy4-title" class="text-base font-extrabold text-slate-900">المطابقة والشحن الدولي</h3>
+          <p id="policy4-body" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            نحرص على مطابقة الطلب للمواصفات المتفق عليها، مع مراعاة أن مواعيد الشحن الدولي قد تتأثر بعوامل النقل والجمارك.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote Request Form & WhatsApp Link / Copy Fallback -->
+    <section id="quote-section" class="rounded-3xl bg-white border border-slate-300 p-6 sm:p-8 shadow-sm space-y-6">
+      <div class="space-y-1.5 border-b border-slate-200 pb-4">
+        <h2 id="quote-heading" class="text-xl sm:text-2xl font-extrabold text-slate-900">
+          نموذج طلب التسعير والتفاوض عبر واتساب
+        </h2>
+        <p id="quote-desc" class="text-xs sm:text-sm text-slate-700">
+          أدخل بيانات طلبك ليتم تجهيز رسالة منظمة لإرسالها إلى واتساب (0552462420) أو نسخها بضغطة واحدة.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <form id="quote-form" class="lg:col-span-7 space-y-4" onsubmit="return false;">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="field-name" id="label-name" class="block text-xs sm:text-sm font-extrabold text-slate-900 mb-1.5">الاسم الكامل</label>
+              <input id="field-name" type="text" class="w-full rounded-xl border-2 border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-950 focus:border-amber-700 focus:bg-white focus:outline-none" />
+            </div>
+
+            <div>
+              <label for="field-phone" id="label-phone" class="block text-xs sm:text-sm font-extrabold text-slate-900 mb-1.5">رقم الهاتف / واتساب</label>
+              <input id="field-phone" type="tel" class="w-full rounded-xl border-2 border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-950 focus:border-amber-700 focus:bg-white focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="field-goods" id="label-goods" class="block text-xs sm:text-sm font-extrabold text-slate-900 mb-1.5">نوعية السلعة (تحدد سعر 1 كغ)</label>
+              <select id="field-goods" class="w-full rounded-xl border-2 border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-extrabold text-slate-950 focus:border-amber-700 focus:bg-white focus:outline-none cursor-pointer"></select>
+            </div>
+
+            <div>
+              <label for="field-weight" id="label-weight" class="block text-xs sm:text-sm font-extrabold text-slate-900 mb-1.5">الوزن / الكمية التقريبية</label>
+              <input id="field-weight" type="text" class="w-full rounded-xl border-2 border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-950 focus:border-amber-700 focus:bg-white focus:outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label for="field-city" id="label-city" class="block text-xs sm:text-sm font-extrabold text-slate-900 mb-1.5">مدينة / ولاية التسليم</label>
+            <input id="field-city" type="text" class="w-full rounded-xl border-2 border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-950 focus:border-amber-700 focus:bg-white focus:outline-none" />
+          </div>
+
+          <div>
+            <label for="field-notes" id="label-notes" class="block text-xs sm:text-sm font-extrabold text-slate-900 mb-1.5">وصف السلعة القانونية أو الرابط أو الملاحظات</label>
+            <textarea id="field-notes" rows="3" class="w-full rounded-xl border-2 border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-950 focus:border-amber-700 focus:bg-white focus:outline-none"></textarea>
+          </div>
+        </form>
+
+        <!-- Formatted Message Preview + WhatsApp Link + Copy Fallback -->
+        <div class="lg:col-span-5 rounded-2xl bg-slate-900 text-white border border-slate-800 p-5 sm:p-6 space-y-4">
+          <div class="flex items-center justify-between gap-2 border-b border-slate-700 pb-3">
+            <h3 id="preview-title" class="text-base sm:text-lg font-extrabold text-amber-300">ملخص رسالة التفاوض</h3>
+            <span class="rounded-lg bg-emerald-700 px-2.5 py-1 text-xs font-extrabold text-white">0552462420</span>
+          </div>
+
+          <pre id="message-preview" class="whitespace-pre-wrap rounded-xl bg-slate-950 border border-slate-800 p-3.5 text-xs text-slate-100 leading-relaxed font-sans"></pre>
+
+          <div class="flex flex-col gap-2.5">
+            <a id="form-wa-link" href="https://wa.me/213552462420?text=" target="_blank" rel="noopener noreferrer"
+               class="btn-glow btn-glow-emerald w-full text-center rounded-xl bg-emerald-600 hover:bg-emerald-500 border border-emerald-300 text-white px-4 py-3 text-sm font-extrabold">
+              فتح واتساب وإرسال الطلب (0552462420)
+            </a>
+
+            <button type="button" id="copy-request-btn"
+                    class="btn-glow btn-glow-amber w-full rounded-xl bg-amber-500 hover:bg-amber-400 border border-amber-200 text-slate-950 px-4 py-2.5 text-sm font-extrabold cursor-pointer">
+              نسخ الرسالة (بديل سريع)
+            </button>
+          </div>
+
+          <p id="copy-feedback-note" class="text-xs text-slate-300 leading-relaxed">
+            يمكنك فتح واتساب مباشرة أو نسخ النص ولصقه في محادثة واتساب على الرقم 0552462420.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq-section" class="rounded-3xl bg-white border border-slate-300 p-6 sm:p-8 shadow-sm space-y-5">
+      <div class="space-y-1.5 border-b border-slate-200 pb-4">
+        <h2 id="faq-heading" class="text-xl sm:text-2xl font-extrabold text-slate-900">الأسئلة الشائعة</h2>
+        <p id="faq-desc" class="text-xs sm:text-sm text-slate-700">إجابات مختصرة حول السلع القانونية، تسعير 1 كغ، التفاوض عبر واتساب، والدول المتاحة.</p>
+      </div>
+
+      <div id="faq-list" class="space-y-3"></div>
+    </section>
+  </main>
+
+  <footer class="mt-10 bg-slate-950 text-slate-300 border-t border-slate-800">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
+      <div class="flex items-center gap-2.5 font-bold text-white">
+        <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-amber-700 text-white" aria-hidden="true">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="12" r="7.5" />
+            <ellipse cx="11" cy="12" rx="3.4" ry="7.5" />
+            <path d="M3.8 12h14.4" />
+            <path d="M16.5 6.5h4.5m-2.2-2.2 2.2 2.2-2.2 2.2" />
+          </svg>
+        </span>
+        <span id="footer-brand">ياسين للاستيراد (Yacine Import) • 0552462420</span>
+      </div>
+      <div id="footer-note">نستورد السلع القانونية والمسموح استيرادها • التفاوض على السعر عبر واتساب</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var WA_INTL = '213552462420';
+
+      // Ordered from farthest to nearest relative to Algeria
+      var COUNTRIES = [
+        {
+          id: 'indonesia',
+          order: 1,
+          label: {
+            ar: '1. إندونيسيا',
+            fr: '1. Indonésie',
+            en: '1. Indonesia'
+          },
+          distanceTag: {
+            ar: 'الأبعد',
+            fr: 'Plus éloigné',
+            en: 'Farthest'
+          }
+        },
+        {
+          id: 'china',
+          order: 2,
+          label: {
+            ar: '2. الصين',
+            fr: '2. Chine',
+            en: '2. China'
+          },
+          distanceTag: {
+            ar: 'بعيد جداً',
+            fr: 'Très éloigné',
+            en: 'Very Far'
+          }
+        },
+        {
+          id: 'dubai_uae',
+          order: 3,
+          label: {
+            ar: '3. دبي / الإمارات',
+            fr: '3. Dubaï / Émirats arabes unis',
+            en: '3. Dubai / UAE'
+          },
+          distanceTag: {
+            ar: 'متوسط إلى بعيد',
+            fr: 'Moyen-éloigné',
+            en: 'Medium-Far'
+          }
+        },
+        {
+          id: 'saudi_arabia',
+          order: 4,
+          label: {
+            ar: '4. السعودية',
+            fr: '4. Arabie saoudite',
+            en: '4. Saudi Arabia'
+          },
+          distanceTag: {
+            ar: 'متوسط',
+            fr: 'Moyen',
+            en: 'Medium'
+          }
+        },
+        {
+          id: 'egypt',
+          order: 5,
+          label: {
+            ar: '5. مصر',
+            fr: '5. Égypte',
+            en: '5. Egypt'
+          },
+          distanceTag: {
+            ar: 'قريب نسبياً',
+            fr: 'Assez proche',
+            en: 'Relatively Near'
+          }
+        },
+        {
+          id: 'turkey',
+          order: 6,
+          label: {
+            ar: '6. تركيا',
+            fr: '6. Turquie',
+            en: '6. Turkey'
+          },
+          distanceTag: {
+            ar: 'الأقرب',
+            fr: 'Plus proche',
+            en: 'Nearest'
+          }
+        }
+      ];
+
+      var GOODS_CATEGORIES = [
+        {
+          id: 'apparel_shoes',
+          label: {
+            ar: 'ألبسة وأحذية',
+            fr: 'Vêtements & Chaussures',
+            en: 'Apparel & Footwear'
+          }
+        },
+        {
+          id: 'electronics_accessories',
+          label: {
+            ar: 'إلكترونيات وإكسسوارات',
+            fr: 'Électronique & Accessoires',
+            en: 'Electronics & Accessories'
+          }
+        },
+        {
+          id: 'household_tools',
+          label: {
+            ar: 'مستلزمات منزلية ومعدات',
+            fr: 'Articles ménagers & Équipements',
+            en: 'Household Items & Equipment'
+          }
+        },
+        {
+          id: 'personal_care_legal',
+          label: {
+            ar: 'منتجات عناية مسموحة',
+            fr: 'Soins autorisés',
+            en: 'Permitted Personal Care'
+          }
+        },
+        {
+          id: 'other_legal_goods',
+          label: {
+            ar: 'سلع قانونية أخرى',
+            fr: 'Autres marchandises légales',
+            en: 'Other Legal Goods'
+          }
+        }
+      ];
+
+      var I18N = {
+        ar: {
+          pageTitle: 'ياسين للاستيراد | Yacine Import',
+          topBarBrand: 'ياسين للاستيراد (Yacine Import) — واتساب: 0552462420',
+          headerTitle: 'ياسين للاستيراد',
+          headerSub: 'Yacine Import • استيراد مصغر',
+          navHow: 'آلية العمل',
+          navCountries: 'الدول',
+          navPolicies: 'الشرط والسياسات',
+          navQuote: 'طلب تسعير',
+          navFaq: 'الأسئلة الشائعة',
+          headerWa: 'واتساب 0552462420',
+          statusWa: 'واتساب مباشر',
+          motto: 'نستورد السلع القانونية والمسموح استيرادها',
+          mottoBadge: '✓ قانوني ومسموح',
+          heroTitle: 'ياسين للاستيراد — استيراد مصغر من 6 دول بتفاوض مباشر عبر واتساب',
+          heroSubtitle: 'ننسّق طلبات الاستيراد المصغر من إندونيسيا، الصين، دبي / الإمارات، السعودية، مصر، وتركيا. لا نعرض أسعاراً ثابتة أو حاسبات سعرية على الموقع؛ لأن السعر يتم التفاوض فيه مباشرة عبر واتساب (0552462420)، ويُحدَّد سعر الكيلوغرام الواحد (1 كغ) حسب نوعية السلعة والبلد المستورد منه.',
+          heroWa: 'تفاوض عبر واتساب (0552462420)',
+          heroQuote: 'تعبئة نموذج الطلب',
+          heroCardTitle: 'ضوابط التعامل والتسعير',
+          heroCard1: '• نقتصر على السلع القانونية والمسموح استيرادها فقط.',
+          heroCard2: '• سعر الكيلوغرام الواحد (1 كغ) يعتمد على نوعية السلعة والبلد المستورد منه.',
+          heroCard3: '• يتم التفاوض على السعر مباشرة عبر واتساب على الرقم 0552462420.',
+          howHeading: 'آلية العمل',
+          howDesc: 'خطوات واضحة ومباشرة من اختيار الدولة والسلعة القانونية حتى التسليم.',
+          step1Title: 'تحديد الدولة والسلعة القانونية',
+          step1Body: 'اختر بلد المنشأ من الأبعد إلى الأقرب وحدّد نوعية السلعة القانونية والوزن أو الكمية.',
+          step2Title: 'التحقق من السماح القانوني',
+          step2Body: 'نراجع مطابقة السلعة لقواعد الاستيراد المسموح بها قبل اعتماد الطلب.',
+          step3Title: 'التفاوض عبر واتساب (0552462420)',
+          step3Body: 'نتفاوض مباشرة على السعر وفق نوعية السلعة والبلد المستورد منه (1 كغ) وشروط الدفع.',
+          step4Title: 'الشحن والتسليم',
+          step4Body: 'نوافيك بمراحل الشحن وصولاً إلى مدينة التسليم المتفق عليها.',
+          countriesBadge: 'من الأبعد إلى الأقرب بالنسبة للجزائر',
+          countriesHeading: 'دول الاستيراد (من الأبعد إلى الأقرب)',
+          countriesDesc: 'الدول مرتبة من الأبعد إلى الأقرب: 1. إندونيسيا، 2. الصين، 3. دبي / الإمارات، 4. السعودية، 5. مصر، 6. تركيا. اختر الدولة بالضغط على البطاقة أو من القائمة المنسدلة.',
+          countrySelectPlaceholder: '-- اختر الدولة --',
+          unselectedCountryText: 'لم يتم اختيار دولة بعد',
+          unselectedCountryMsg: 'غير محددة بعد',
+          countrySelectLabel: 'اختر بلد المنشأ من القائمة المنسدلة:',
+          selectedCountryCaption: 'البلد المختار حالياً:',
+          selectedCountryNote: 'سعر 1 كغ يعتمد على نوعية السلعة والبلد • التفاوض عبر واتساب (0552462420)',
+          policiesHeading: 'شرط الكيلوغرام الواحد (1 كغ) والسياسات',
+          policiesDesc: 'نعتمد وضوح الشروط منذ البداية دون عرض أي أسعار ثابتة أو حاسبات سعرية على الموقع.',
+          policy1Title: 'شرط تحديد سعر الكيلوغرام الواحد (1 كغ)',
+          policy1Body: 'يُحدَّد سعر الكيلوغرام الواحد (1 كغ) حسب نوعية السلعة والبلد المستورد منه (من إندونيسيا الأبعد إلى تركيا الأقرب)، ويتم التفاوض على السعر النهائي مباشرة عبر واتساب على الرقم 0552462420.',
+          policy2Title: 'السلع القانونية والمسموح استيرادها',
+          policy2Body: 'نستورد السلع القانونية والمسموح استيرادها فقط. لا نقبل أي مواد محظورة أو مقيدة أو مخالفة للقوانين التنظيمية المعمول بها.',
+          policy3Title: 'التفاوض والاتفاق على الشروط',
+          policy3Body: 'يتم الاتفاق عبر واتساب على تفاصيل المنتج، الوزن أو الكمية، آلية الدفع أو العربون، والمدة التقديرية للوصول قبل بدء التنفيذ.',
+          policy4Title: 'المطابقة والشحن الدولي',
+          policy4Body: 'نحرص على مطابقة الطلب للمواصفات المتفق عليها، مع مراعاة أن مواعيد الشحن الدولي قد تتأثر بعوامل النقل والجمارك.',
+          quoteHeading: 'نموذج طلب التسعير والتفاوض عبر واتساب',
+          quoteDesc: 'أدخل بيانات طلبك ليتم تجهيز رسالة منظمة لإرسالها إلى واتساب (0552462420) أو نسخها بضغطة واحدة.',
+          labelName: 'الاسم الكامل',
+          phName: 'مثال: ياسين بن علي',
+          labelPhone: 'رقم الهاتف / واتساب',
+          phPhone: 'مثال: 0552462420',
+          labelGoods: 'نوعية السلعة (تحدد سعر 1 كغ)',
+          labelWeight: 'الوزن / الكمية التقريبية',
+          phWeight: 'مثال: 4 كغ أو 15 قطعة',
+          labelCity: 'مدينة / ولاية التسليم',
+          phCity: 'مثال: المدية، الجزائر العاصمة...',
+          labelNotes: 'وصف السلعة القانونية أو الرابط أو الملاحظات',
+          phNotes: 'اكتب وصف السلعة المسموح استيرادها أو الرابط...',
+          previewTitle: 'ملخص رسالة التفاوض',
+          formWaLink: 'فتح واتساب وإرسال الطلب (0552462420)',
+          copyBtn: 'نسخ الرسالة (بديل سريع)',
+          copyNote: 'يمكنك فتح واتساب مباشرة أو نسخ النص ولصقه في محادثة واتساب على الرقم 0552462420.',
+          copiedMsg: 'تم نسخ رسالة التفاوض بنجاح؛ يمكنك لصقها مباشرة في واتساب (0552462420).',
+          faqHeading: 'الأسئلة الشائعة',
+          faqDesc: 'إجابات مختصرة حول السلع القانونية، تسعير 1 كغ، التفاوض عبر واتساب، والدول المتاحة.',
+          faqs: [
+            {
+              q: 'ما هي السلع التي يتم استيرادها عبر ياسين للاستيراد؟',
+              a: 'نستورد السلع القانونية والمسموح استيرادها فقط، ونعتذر عن أي مواد ممنوعة أو غير قانونية.'
+            },
+            {
+              q: 'لماذا لا توجد أسعار ثابتة أو حاسبة أسعار على الموقع؟',
+              a: 'لأن السعر يتم التفاوض فيه مباشرة عبر واتساب على الرقم 0552462420، ويُحدَّد سعر 1 كغ حسب نوعية السلعة والبلد المستورد منه.'
+            },
+            {
+              q: 'ما هو ترتيب الدول المتاحة للاستيراد؟',
+              a: 'الدول مرتبة من الأبعد إلى الأقرب بالنسبة للجزائر: 1. إندونيسيا، 2. الصين، 3. دبي / الإمارات، 4. السعودية، 5. مصر، 6. تركيا.'
+            },
+            {
+              q: 'كيف أبدأ التفاوض على طلبي؟',
+              a: 'اختر الدولة ونوعية السلعة في النموذج، ثم اضغط على رابط واتساب (0552462420) أو انسخ الرسالة وأرسلها مباشرة.'
+            }
+          ],
+          footerBrand: 'ياسين للاستيراد (Yacine Import) • 0552462420',
+          footerNote: 'نستورد السلع القانونية والمسموح استيرادها • التفاوض على السعر عبر واتساب',
+          msgTitle: 'ياسين للاستيراد (Yacine Import)',
+          msgMotto: 'نستورد السلع القانونية والمسموح استيرادها',
+          msgCountry: 'الدولة (الأبعد ← الأقرب)',
+          msgGoods: 'نوعية السلعة',
+          msgName: 'الاسم',
+          msgPhone: 'الهاتف',
+          msgWeight: 'الوزن / الكمية',
+          msgCity: 'مدينة التسليم',
+          msgNotes: 'التفاصيل',
+          msgKgRule: 'شرط 1 كغ: حسب نوعية السلعة والبلد المستورد منه',
+          msgNegotiation: 'السعر: يتم التفاوض فيه عبر واتساب (0552462420)',
+          statusFmt: function (dirLabel, countryLabel) {
+            return 'اللغة: العربية (' + dirLabel + ') • الدولة: ' + countryLabel + ' • التفاوض على السعر عبر واتساب: 0552462420';
+          }
+        },
+        fr: {
+          pageTitle: 'Yacine Import | ياسين للاستيراد',
+          topBarBrand: 'Yacine Import (ياسين للاستيراد) — WhatsApp : 0552462420',
+          headerTitle: 'Yacine Import',
+          headerSub: 'ياسين للاستيراد • Micro-importation',
+          navHow: 'Fonctionnement',
+          navCountries: 'Pays',
+          navPolicies: 'Règle & Politiques',
+          navQuote: 'Demande de devis',
+          navFaq: 'FAQ',
+          headerWa: 'WhatsApp 0552462420',
+          statusWa: 'WhatsApp direct',
+          motto: "Nous importons uniquement des marchandises légales et autorisées à l'importation",
+          mottoBadge: '✓ Légal & Autorisé',
+          heroTitle: 'Yacine Import — Micro-importation depuis 6 pays avec négociation sur WhatsApp',
+          heroSubtitle: "Nous coordonnons vos demandes de micro-importation depuis l'Indonésie, la Chine, Dubaï / Émirats arabes unis, l'Arabie saoudite, l'Égypte et la Turquie. Aucun prix fixe ou calculateur n'est affiché sur le site : le prix se négocie directement sur WhatsApp (0552462420), et le tarif au 1 kg dépend du type de marchandise et du pays d'origine.",
+          heroWa: 'Négocier sur WhatsApp (0552462420)',
+          heroQuote: 'Remplir la demande',
+          heroCardTitle: 'Règles de service et de tarification',
+          heroCard1: "• Nous importons uniquement les marchandises légales et autorisées à l'importation.",
+          heroCard2: "• Le tarif au 1 kg dépend du type de marchandise et du pays d'origine.",
+          heroCard3: '• Le prix se négocie directement sur WhatsApp au 0552462420.',
+          howHeading: 'Fonctionnement',
+          howDesc: 'Des étapes simples et claires, du choix du pays et de la marchandise légale jusqu’à la livraison.',
+          step1Title: 'Choix du pays et de la marchandise légale',
+          step1Body: "Sélectionnez le pays d'origine du plus éloigné au plus proche, le type de marchandise légale et le poids ou la quantité.",
+          step2Title: 'Vérification de la conformité légale',
+          step2Body: "Nous vérifions que la marchandise est autorisée à l'importation avant validation.",
+          step3Title: 'Négociation sur WhatsApp (0552462420)',
+          step3Body: "Nous négocions directement le prix selon le type de marchandise et le pays d'origine (1 kg) ainsi que les conditions.",
+          step4Title: 'Expédition et livraison',
+          step4Body: "Nous suivons l'acheminement jusqu'à la ville de livraison convenue.",
+          countriesBadge: "Du plus éloigné au plus proche par rapport à l'Algérie",
+          countriesHeading: "Pays d'importation (du plus éloigné au plus proche)",
+          countriesDesc: "Pays classés du plus éloigné au plus proche : 1. Indonésie, 2. Chine, 3. Dubaï / Émirats arabes unis, 4. Arabie saoudite, 5. Égypte, 6. Turquie. Sélectionnez un pays via les cartes ou la liste déroulante.",
+          countrySelectPlaceholder: '-- Choisir un pays --',
+          unselectedCountryText: 'Aucun pays sélectionné pour le moment',
+          unselectedCountryMsg: 'Non sélectionné',
+          countrySelectLabel: "Choisir le pays d'origine dans la liste déroulante :",
+          selectedCountryCaption: 'Pays sélectionné :',
+          selectedCountryNote: '1 kg selon marchandise & pays • Négociation sur WhatsApp (0552462420)',
+          policiesHeading: 'Condition du 1 kg et politiques',
+          policiesDesc: 'Des règles transparentes dès le départ, sans prix fixes ni calculateurs sur le site.',
+          policy1Title: 'Condition du tarif au kilogramme (1 kg)',
+          policy1Body: "Le tarif au kilogramme (1 kg) dépend du type de marchandise et du pays d'origine (de l'Indonésie la plus éloignée à la Turquie la plus proche), et le prix final se négocie directement sur WhatsApp au 0552462420.",
+          policy2Title: "Marchandises légales et autorisées à l'importation",
+          policy2Body: "Nous importons uniquement les marchandises légales et autorisées à l'importation. Tout article interdit ou non conforme est exclu.",
+          policy3Title: 'Négociation et accord sur les modalités',
+          policy3Body: "Les détails du produit, le poids ou la quantité, l'acompte ou paiement et les délais estimés sont convenus sur WhatsApp avant exécution.",
+          policy4Title: 'Conformité et transport international',
+          policy4Body: "Nous veillons à la conformité selon les spécifications convenues, tout en tenant compte des aléas du transport et des douanes.",
+          quoteHeading: 'Formulaire de demande et négociation WhatsApp',
+          quoteDesc: 'Renseignez votre demande pour préparer un message structuré à envoyer sur WhatsApp (0552462420) ou à copier.',
+          labelName: 'Nom complet',
+          phName: 'Ex. : Yacine Benali',
+          labelPhone: 'Téléphone / WhatsApp',
+          phPhone: 'Ex. : 0552462420',
+          labelGoods: 'Type de marchandise (détermine le 1 kg)',
+          labelWeight: 'Poids / Quantité approximative',
+          phWeight: 'Ex. : 4 kg ou 15 pièces',
+          labelCity: 'Ville / Wilaya de livraison',
+          phCity: 'Ex. : Médéa, Alger...',
+          labelNotes: 'Description de la marchandise légale, lien ou remarques',
+          phNotes: 'Décrivez la marchandise autorisée ou collez un lien...',
+          previewTitle: 'Aperçu du message de négociation',
+          formWaLink: 'Ouvrir WhatsApp et envoyer (0552462420)',
+          copyBtn: 'Copier le message (secours rapide)',
+          copyNote: 'Vous pouvez ouvrir WhatsApp directement ou copier le texte pour le coller dans WhatsApp au 0552462420.',
+          copiedMsg: 'Message copié ; vous pouvez le coller directement dans WhatsApp (0552462420).',
+          faqHeading: 'Questions fréquentes',
+          faqDesc: 'Réponses claires sur les marchandises légales, la règle du 1 kg, la négociation WhatsApp et les pays.',
+          faqs: [
+            {
+              q: 'Quelles marchandises importez-vous avec Yacine Import ?',
+              a: "Nous importons uniquement les marchandises légales et autorisées à l'importation ; les articles interdits sont exclus."
+            },
+            {
+              q: 'Pourquoi aucun prix fixe ou calculateur ne figure sur le site ?',
+              a: "Parce que le prix se négocie directement sur WhatsApp au 0552462420, et que le 1 kg dépend du type de marchandise et du pays d'origine."
+            },
+            {
+              q: "Quel est l'ordre des pays disponibles ?",
+              a: "Les pays sont classés du plus éloigné au plus proche par rapport à l'Algérie : 1. Indonésie, 2. Chine, 3. Dubaï / Émirats, 4. Arabie saoudite, 5. Égypte, 6. Turquie."
+            },
+            {
+              q: 'Comment démarrer la négociation pour ma demande ?',
+              a: 'Choisissez le pays et le type de marchandise dans le formulaire, puis cliquez sur le lien WhatsApp (0552462420) ou copiez le message.'
+            }
+          ],
+          footerBrand: 'Yacine Import (ياسين للاستيراد) • 0552462420',
+          footerNote: "Nous importons uniquement les marchandises légales et autorisées à l'importation • Négociation sur WhatsApp",
+          msgTitle: 'Yacine Import (ياسين للاستيراد)',
+          msgMotto: "Nous importons uniquement les marchandises légales et autorisées à l'importation",
+          msgCountry: 'Pays (Loin ← Proche)',
+          msgGoods: 'Type de marchandise',
+          msgName: 'Nom',
+          msgPhone: 'Téléphone',
+          msgWeight: 'Poids / Quantité',
+          msgCity: 'Ville de livraison',
+          msgNotes: 'Détails',
+          msgKgRule: "Règle 1 kg : selon type de marchandise et pays d'origine",
+          msgNegotiation: 'Prix : négocié sur WhatsApp (0552462420)',
+          statusFmt: function (dirLabel, countryLabel) {
+            return 'Langue : Français (' + dirLabel + ') • Pays : ' + countryLabel + ' • Négociation sur WhatsApp : 0552462420';
+          }
+        },
+        en: {
+          pageTitle: 'Yacine Import | ياسين للاستيراد',
+          topBarBrand: 'Yacine Import (ياسين للاستيراد) — WhatsApp: 0552462420',
+          headerTitle: 'Yacine Import',
+          headerSub: 'ياسين للاستيراد • Micro-Importation',
+          navHow: 'How It Works',
+          navCountries: 'Countries',
+          navPolicies: 'Rule & Policies',
+          navQuote: 'Quote Request',
+          navFaq: 'FAQ',
+          headerWa: 'WhatsApp 0552462420',
+          statusWa: 'Direct WhatsApp',
+          motto: 'We import legal goods permitted for importation',
+          mottoBadge: '✓ Legal & Permitted',
+          heroTitle: 'Yacine Import — Micro-importation from 6 countries with direct WhatsApp negotiation',
+          heroSubtitle: 'We coordinate micro-import requests from Indonesia, China, Dubai / UAE, Saudi Arabia, Egypt, and Turkey. No fixed prices or price calculators are displayed on the site because pricing is negotiated directly via WhatsApp (0552462420), and the per-1kg rate depends on goods type and origin country.',
+          heroWa: 'Negotiate on WhatsApp (0552462420)',
+          heroQuote: 'Fill Request Form',
+          heroCardTitle: 'Service & Pricing Rules',
+          heroCard1: '• We import legal goods permitted for importation only.',
+          heroCard2: '• The per-1kg rate depends on goods type and origin country.',
+          heroCard3: '• Pricing is negotiated directly via WhatsApp at 0552462420.',
+          howHeading: 'How It Works',
+          howDesc: 'Clear, direct steps from selecting the country and legal item to delivery.',
+          step1Title: 'Select Country & Legal Item',
+          step1Body: 'Choose the origin country from farthest to nearest, legal goods type, and approximate weight or quantity.',
+          step2Title: 'Legal Import Check',
+          step2Body: 'We check that your requested items are permitted for importation before proceeding.',
+          step3Title: 'Negotiate on WhatsApp (0552462420)',
+          step3Body: 'We negotiate pricing directly based on goods type and origin country (1 kg) along with order terms.',
+          step4Title: 'Shipping & Delivery',
+          step4Body: 'We keep you updated through transit until delivery to your specified city.',
+          countriesBadge: 'Farthest to nearest relative to Algeria',
+          countriesHeading: 'Import Countries (Farthest to Nearest)',
+          countriesDesc: 'Countries ordered from farthest to nearest: 1. Indonesia, 2. China, 3. Dubai / UAE, 4. Saudi Arabia, 5. Egypt, 6. Turkey. Select a country by clicking a card or using the dropdown.',
+          countrySelectPlaceholder: '-- Select a country --',
+          unselectedCountryText: 'No country selected yet',
+          unselectedCountryMsg: 'Not selected',
+          countrySelectLabel: 'Choose origin country from dropdown:',
+          selectedCountryCaption: 'Currently selected country:',
+          selectedCountryNote: '1 kg by goods type & country • Negotiated via WhatsApp (0552462420)',
+          policiesHeading: 'Per-1kg Rule & Policies',
+          policiesDesc: 'Clear terms from the start with zero fixed price tags or price calculators on the page.',
+          policy1Title: 'Per-Kilogram (1 kg) Rate Condition',
+          policy1Body: 'The per-kilogram (1 kg) rate depends on goods type and origin country (from farthest Indonesia to nearest Turkey), and final pricing is negotiated directly via WhatsApp at 0552462420.',
+          policy2Title: 'Legal Goods Permitted for Importation',
+          policy2Body: 'We import legal goods permitted for importation only. Prohibited, restricted, or non-compliant items are not accepted.',
+          policy3Title: 'Negotiation & Agreed Terms',
+          policy3Body: 'Item specifications, weight or quantity, payment or deposit terms, and estimated transit are agreed via WhatsApp before execution.',
+          policy4Title: 'Compliance & International Transit',
+          policy4Body: 'We aim to match agreed specifications while accounting for international shipping and customs timelines.',
+          quoteHeading: 'Quote Request Form & WhatsApp Negotiation',
+          quoteDesc: 'Enter your request details to prepare a structured message to send on WhatsApp (0552462420) or copy with one click.',
+          labelName: 'Full Name',
+          phName: 'e.g., Yacine Benali',
+          labelPhone: 'Phone / WhatsApp',
+          phPhone: 'e.g., 0552462420',
+          labelGoods: 'Goods Type (determines 1 kg)',
+          labelWeight: 'Approx. Weight / Quantity',
+          phWeight: 'e.g., 4 kg or 15 units',
+          labelCity: 'Delivery City / Province',
+          phCity: 'e.g., Médéa, Algiers...',
+          labelNotes: 'Legal Goods Description, Link, or Notes',
+          phNotes: 'Describe the permitted item or paste a link...',
+          previewTitle: 'Negotiation Message Preview',
+          formWaLink: 'Open WhatsApp & Send Request (0552462420)',
+          copyBtn: 'Copy Message (Quick Fallback)',
+          copyNote: 'You can open WhatsApp directly or copy the text and paste it into a WhatsApp chat with 0552462420.',
+          copiedMsg: 'Negotiation message copied; you can paste it directly into WhatsApp (0552462420).',
+          faqHeading: 'Frequently Asked Questions',
+          faqDesc: 'Direct answers about legal goods, the 1 kg rule, WhatsApp negotiation, and available countries.',
+          faqs: [
+            {
+              q: 'What goods does Yacine Import handle?',
+              a: 'We import legal goods permitted for importation only; prohibited or unlawful items are not accepted.'
+            },
+            {
+              q: 'Why are there no fixed prices or price calculators on the website?',
+              a: 'Because pricing is negotiated directly via WhatsApp at 0552462420, and the per-1kg rate depends on goods type and origin country.'
+            },
+            {
+              q: 'How are the import countries ordered?',
+              a: 'Countries are ordered from farthest to nearest relative to Algeria: 1. Indonesia, 2. China, 3. Dubai / UAE, 4. Saudi Arabia, 5. Egypt, 6. Turkey.'
+            },
+            {
+              q: 'How do I start negotiating my order?',
+              a: 'Select your country and goods type in the form, then click the WhatsApp link (0552462420) or copy the formatted message.'
+            }
+          ],
+          footerBrand: 'Yacine Import (ياسين للاستيراد) • 0552462420',
+          footerNote: 'We import legal goods permitted for importation • Pricing negotiated via WhatsApp',
+          msgTitle: 'Yacine Import (ياسين للاستيراد)',
+          msgMotto: 'We import legal goods permitted for importation',
+          msgCountry: 'Country (Farthest ← Nearest)',
+          msgGoods: 'Goods Type',
+          msgName: 'Name',
+          msgPhone: 'Phone',
+          msgWeight: 'Weight / Quantity',
+          msgCity: 'Delivery City',
+          msgNotes: 'Details',
+          msgKgRule: '1 kg Rule: Depends on goods type & origin country',
+          msgNegotiation: 'Pricing: Negotiated via WhatsApp (0552462420)',
+          statusFmt: function (dirLabel, countryLabel) {
+            return 'Language: English (' + dirLabel + ') • Country: ' + countryLabel + ' • Pricing negotiated via WhatsApp: 0552462420';
+          }
+        }
+      };
+
+      var state = {
+        lang: 'ar',
+        countryId: '',
+        goodsId: 'apparel_shoes',
+        name: '',
+        phone: '',
+        weight: '',
+        city: '',
+        notes: '',
+        statusOverride: ''
+      };
+
+      function findCountry(id) {
+        if (!id) return null;
+        for (var i = 0; i < COUNTRIES.length; i++) {
+          if (COUNTRIES[i].id === id) return COUNTRIES[i];
+        }
+        return null;
+      }
+
+      function findGoods(id) {
+        for (var i = 0; i < GOODS_CATEGORIES.length; i++) {
+          if (GOODS_CATEGORIES[i].id === id) return GOODS_CATEGORIES[i];
+        }
+        return GOODS_CATEGORIES[0];
+      }
+
+      function buildMessage() {
+        var t = I18N[state.lang];
+        var country = findCountry(state.countryId);
+        var goods = findGoods(state.goodsId);
+        var countryText = country
+          ? country.label[state.lang] + ' (' + country.distanceTag[state.lang] + ')'
+          : t.unselectedCountryMsg;
+
+        var lines = [
+          t.msgTitle,
+          t.msgMotto,
+          t.msgCountry + ': ' + countryText,
+          t.msgGoods + ': ' + goods.label[state.lang]
+        ];
+
+        if (state.name.trim()) lines.push(t.msgName + ': ' + state.name.trim());
+        if (state.phone.trim()) lines.push(t.msgPhone + ': ' + state.phone.trim());
+        if (state.weight.trim()) lines.push(t.msgWeight + ': ' + state.weight.trim());
+        if (state.city.trim()) lines.push(t.msgCity + ': ' + state.city.trim());
+        if (state.notes.trim()) lines.push(t.msgNotes + ': ' + state.notes.trim());
+
+        lines.push(t.msgKgRule);
+        lines.push(t.msgNegotiation);
+
+        return lines.join('\n');
+      }
+
+      function refreshWhatsApp() {
+        var msg = buildMessage();
+        var href = 'https://wa.me/' + WA_INTL + '?text=' + encodeURIComponent(msg);
+
+        var previewEl = document.getElementById('message-preview');
+        if (previewEl) previewEl.textContent = msg;
+
+        ['header-wa-link', 'status-wa-link', 'hero-wa-link', 'form-wa-link'].forEach(function (id) {
+          var anchor = document.getElementById(id);
+          if (anchor) anchor.setAttribute('href', href);
+        });
+      }
+
+      function refreshStatusBar() {
+        var t = I18N[state.lang];
+        var statusEl = document.getElementById('status-message');
+        if (!statusEl) return;
+
+        if (state.statusOverride) {
+          statusEl.textContent = state.statusOverride;
+          return;
+        }
+
+        var country = findCountry(state.countryId);
+        var countryStatusText = country ? country.label[state.lang] : t.unselectedCountryMsg;
+        var dirLabel = state.lang === 'ar' ? 'RTL' : 'LTR';
+        statusEl.textContent = t.statusFmt(dirLabel, countryStatusText);
+      }
+
+      function selectCountry(countryId, clearOverride) {
+        if (clearOverride) state.statusOverride = '';
+        var t = I18N[state.lang];
+        var country = findCountry(countryId);
+        state.countryId = country ? country.id : '';
+
+        document.querySelectorAll('.country-card').forEach(function (btn) {
+          var selected = Boolean(country) && btn.getAttribute('data-country-id') === country.id;
+          btn.classList.toggle('is-selected', selected);
+          btn.setAttribute('aria-pressed', selected ? 'true' : 'false');
+        });
+
+        var selectEl = document.getElementById('origin-country-select');
+        if (selectEl && selectEl.value !== state.countryId) {
+          selectEl.value = state.countryId;
+        }
+
+        var nameEl = document.getElementById('selected-country-name');
+        if (nameEl) {
+          nameEl.textContent = country
+            ? country.label[state.lang] + ' — ' + country.distanceTag[state.lang]
+            : t.unselectedCountryText;
+        }
+
+        refreshStatusBar();
+        refreshWhatsApp();
+      }
+
+      function renderCountries() {
+        var t = I18N[state.lang];
+        var grid = document.getElementById('country-cards-grid');
+        var selectEl = document.getElementById('origin-country-select');
+
+        if (grid) {
+          grid.innerHTML = '';
+          COUNTRIES.forEach(function (c) {
+            var isSel = state.countryId === c.id;
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.setAttribute('data-country-id', c.id);
+            btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+            btn.className =
+              'country-card btn-glow w-full text-start rounded-2xl border-2 px-4 py-3.5 cursor-pointer flex items-center justify-between gap-2 ' +
+              (isSel
+                ? 'is-selected bg-amber-700 text-white border-amber-300'
+                : 'bg-slate-50 text-slate-900 border-slate-300 hover:border-amber-500 hover:bg-amber-50 hover:shadow-[0_0_16px_rgba(245,158,11,0.28)]');
+
+            var titleSpan = document.createElement('span');
+            titleSpan.className = 'text-sm sm:text-base font-extrabold';
+            titleSpan.textContent = c.label[state.lang];
+
+            var tagSpan = document.createElement('span');
+            tagSpan.className =
+              'text-xs font-bold px-2.5 py-1 rounded-lg ' +
+              (isSel ? 'bg-black/20 text-white' : 'bg-white text-slate-700 border border-slate-200');
+            tagSpan.textContent = c.distanceTag[state.lang];
+
+            btn.appendChild(titleSpan);
+            btn.appendChild(tagSpan);
+
+            btn.addEventListener('click', function () {
+              selectCountry(c.id, true);
+            });
+
+            grid.appendChild(btn);
+          });
+        }
+
+        if (selectEl) {
+          selectEl.innerHTML = '';
+          var placeholderOpt = document.createElement('option');
+          placeholderOpt.value = '';
+          placeholderOpt.textContent = t.countrySelectPlaceholder;
+          if (!state.countryId) placeholderOpt.selected = true;
+          selectEl.appendChild(placeholderOpt);
+
+          COUNTRIES.forEach(function (c) {
+            var opt = document.createElement('option');
+            opt.value = c.id;
+            opt.textContent = c.label[state.lang] + ' (' + c.distanceTag[state.lang] + ')';
+            if (state.countryId === c.id) opt.selected = true;
+            selectEl.appendChild(opt);
+          });
+        }
+      }
+
+      function renderGoods() {
+        var goodsSelect = document.getElementById('field-goods');
+        if (!goodsSelect) return;
+        goodsSelect.innerHTML = '';
+        GOODS_CATEGORIES.forEach(function (g) {
+          var opt = document.createElement('option');
+          opt.value = g.id;
+          opt.textContent = g.label[state.lang];
+          if (g.id === state.goodsId) opt.selected = true;
+          goodsSelect.appendChild(opt);
+        });
+      }
+
+      function renderFaq() {
+        var container = document.getElementById('faq-list');
+        if (!container) return;
+        container.innerHTML = '';
+        var faqs = I18N[state.lang].faqs;
+
+        faqs.forEach(function (item, idx) {
+          var details = document.createElement('details');
+          details.className = 'rounded-2xl border border-slate-300 bg-slate-50 p-4';
+          if (idx === 0) details.open = true;
+
+          var summary = document.createElement('summary');
+          summary.className = 'text-sm sm:text-base font-extrabold text-slate-900 cursor-pointer select-none';
+          summary.textContent = item.q;
+
+          var p = document.createElement('p');
+          p.className = 'mt-2.5 text-xs sm:text-sm text-slate-700 leading-relaxed';
+          p.textContent = item.a;
+
+          details.appendChild(summary);
+          details.appendChild(p);
+          container.appendChild(details);
+        });
+      }
+
+      function setLanguage(lang, clearOverride) {
+        if (clearOverride) state.statusOverride = '';
+        state.lang = I18N[lang] ? lang : 'ar';
+        var t = I18N[state.lang];
+
+        document.documentElement.lang = state.lang;
+        document.documentElement.dir = state.lang === 'ar' ? 'rtl' : 'ltr';
+        document.title = t.pageTitle;
+
+        document.querySelectorAll('.lang-btn').forEach(function (btn) {
+          var active = btn.getAttribute('data-lang') === state.lang;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+
+        function textById(id, val) {
+          var el = document.getElementById(id);
+          if (el) el.textContent = val;
+        }
+        function phById(id, val) {
+          var el = document.getElementById(id);
+          if (el) el.setAttribute('placeholder', val);
+        }
+
+        textById('top-bar-brand', t.topBarBrand);
+        textById('header-title', t.headerTitle);
+        textById('header-sub', t.headerSub);
+        textById('nav-how', t.navHow);
+        textById('nav-countries', t.navCountries);
+        textById('nav-policies', t.navPolicies);
+        textById('nav-quote', t.navQuote);
+        textById('nav-faq', t.navFaq);
+        textById('header-wa-link', t.headerWa);
+        textById('status-wa-link', t.statusWa);
+
+        textById('hero-motto-text', t.motto);
+        textById('hero-motto-badge', t.mottoBadge);
+        textById('hero-title', t.heroTitle);
+        textById('hero-subtitle', t.heroSubtitle);
+        textById('hero-wa-link', t.heroWa);
+        textById('hero-quote-link', t.heroQuote);
+        textById('hero-card-title', t.heroCardTitle);
+        textById('hero-card-item1', t.heroCard1);
+        textById('hero-card-item2', t.heroCard2);
+        textById('hero-card-item3', t.heroCard3);
+
+        textById('how-heading', t.howHeading);
+        textById('how-desc', t.howDesc);
+        textById('step1-title', t.step1Title);
+        textById('step1-body', t.step1Body);
+        textById('step2-title', t.step2Title);
+        textById('step2-body', t.step2Body);
+        textById('step3-title', t.step3Title);
+        textById('step3-body', t.step3Body);
+        textById('step4-title', t.step4Title);
+        textById('step4-body', t.step4Body);
+
+        textById('countries-badge', t.countriesBadge);
+        textById('countries-heading', t.countriesHeading);
+        textById('countries-desc', t.countriesDesc);
+        textById('country-select-label', t.countrySelectLabel);
+        textById('selected-country-caption', t.selectedCountryCaption);
+        textById('selected-country-note', t.selectedCountryNote);
+
+        textById('policies-heading', t.policiesHeading);
+        textById('policies-desc', t.policiesDesc);
+        textById('policy1-title', t.policy1Title);
+        textById('policy1-body', t.policy1Body);
+        textById('policy2-title', t.policy2Title);
+        textById('policy2-body', t.policy2Body);
+        textById('policy3-title', t.policy3Title);
+        textById('policy3-body', t.policy3Body);
+        textById('policy4-title', t.policy4Title);
+        textById('policy4-body', t.policy4Body);
+
+        textById('quote-heading', t.quoteHeading);
+        textById('quote-desc', t.quoteDesc);
+        textById('label-name', t.labelName);
+        phById('field-name', t.phName);
+        textById('label-phone', t.labelPhone);
+        phById('field-phone', t.phPhone);
+        textById('label-goods', t.labelGoods);
+        textById('label-weight', t.labelWeight);
+        phById('field-weight', t.phWeight);
+        textById('label-city', t.labelCity);
+        phById('field-city', t.phCity);
+        textById('label-notes', t.labelNotes);
+        phById('field-notes', t.phNotes);
+        textById('preview-title', t.previewTitle);
+        textById('form-wa-link', t.formWaLink);
+        textById('copy-request-btn', t.copyBtn);
+        textById('copy-feedback-note', t.copyNote);
+
+        textById('faq-heading', t.faqHeading);
+        textById('faq-desc', t.faqDesc);
+        textById('footer-brand', t.footerBrand);
+        textById('footer-note', t.footerNote);
+
+        renderCountries();
+        renderGoods();
+        renderFaq();
+        selectCountry(state.countryId, false);
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.lang-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            setLanguage(btn.getAttribute('data-lang'), true);
+          });
+        });
+
+        var countrySelect = document.getElementById('origin-country-select');
+        if (countrySelect) {
+          countrySelect.addEventListener('change', function () {
+            selectCountry(countrySelect.value, true);
+          });
+        }
+
+        var goodsSelect = document.getElementById('field-goods');
+        if (goodsSelect) {
+          goodsSelect.addEventListener('change', function () {
+            state.goodsId = goodsSelect.value;
+            refreshWhatsApp();
+          });
+        }
+
+        var inputs = [
+          { id: 'field-name', key: 'name' },
+          { id: 'field-phone', key: 'phone' },
+          { id: 'field-weight', key: 'weight' },
+          { id: 'field-city', key: 'city' },
+          { id: 'field-notes', key: 'notes' }
+        ];
+
+        inputs.forEach(function (cfg) {
+          var el = document.getElementById(cfg.id);
+          if (el) {
+            el.addEventListener('input', function () {
+              state[cfg.key] = el.value;
+              refreshWhatsApp();
+            });
+          }
+        });
+
+        var copyBtn = document.getElementById('copy-request-btn');
+        if (copyBtn) {
+          copyBtn.addEventListener('click', function () {
+            var text = buildMessage();
+            var copied = false;
+
+            try {
+              var ta = document.createElement('textarea');
+              ta.value = text;
+              ta.setAttribute('readonly', '');
+              ta.style.position = 'fixed';
+              ta.style.top = '-9999px';
+              document.body.appendChild(ta);
+              ta.select();
+              copied = document.execCommand('copy');
+              document.body.removeChild(ta);
+            } catch (_err) {
+              copied = false;
+            }
+
+            if (!copied && navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(text).catch(function () {});
+            }
+
+            state.statusOverride = I18N[state.lang].copiedMsg;
+            refreshStatusBar();
+          });
+        }
+
+        setLanguage('ar', false);
+      });
+    })();
+  </script>
+</body>
+</html>
